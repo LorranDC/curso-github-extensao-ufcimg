@@ -8,4 +8,3 @@ Este portfólio reúne informações sobre minha trajetória, projetos desenvolv
 - Git
 - GitHub
 - Markdown
-Linha de teste experimental.

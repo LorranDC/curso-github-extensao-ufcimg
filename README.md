@@ -8,3 +8,8 @@ Este portfólio reúne informações sobre minha trajetória, projetos desenvolv
 - Git
 - GitHub
 - Markdown
+
+## Minhas Habilidades
+- Controle de versão com Git e GitHub
+- Documentação técnica com Markdown
+- Fluxo de branches e resolução de conflitos

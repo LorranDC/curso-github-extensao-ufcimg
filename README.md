@@ -10,3 +10,5 @@ Este portfólio reúne informações sobre minha trajetória, projetos desenvolv
 - Markdown
 
 ## Meus Projetos
+- **Portfólio Git**: Repositório de estudos e prática com Git e GitHub.
+- **Atividades de Versionamento**: Exercícios práticos de commits, branches, merge e resolução de conflitos.
